@@ -1,0 +1,37 @@
+.env
+.env.*
+!.env.example
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large/rebuildable corpus artifacts. Keep these outside Git.
+data/raw/
+data/extracted*/
+data/chunks/
+data/*.sqlite
+data/*.sqlite-*
+
+# Local run output.
+logs/
+*.log
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Download/evaluation scratch data can be regenerated or shared separately.
+metadata/tar_priedai_batches/
+metadata/download_manifest.csv
+metadata/tar_priedai_rows.json
+metadata/ocr_candidates.csv
+metadata/*assignment*.json
+metadata/eval_seed*.json
+metadata/eval_queries_*.json
+metadata/eval_results_*.json
+
+# OCR model files are too large for this repo handoff.
+vendor/tessdata/

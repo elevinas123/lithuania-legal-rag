@@ -1,0 +1,29 @@
+{
+  "hybrid": {
+    "mode": "hybrid",
+    "cases": 100,
+    "mrr": 0.48078968253968263,
+    "hit_at_1": 0.4,
+    "hit_at_3": 0.54,
+    "hit_at_5": 0.6,
+    "hit_at_10": 0.67
+  },
+  "semantic": {
+    "mode": "semantic",
+    "cases": 100,
+    "mrr": 0.47275000000000006,
+    "hit_at_1": 0.38,
+    "hit_at_3": 0.54,
+    "hit_at_5": 0.6,
+    "hit_at_10": 0.67
+  },
+  "fts": {
+    "mode": "fts",
+    "cases": 100,
+    "mrr": 0.19046428571428567,
+    "hit_at_1": 0.13,
+    "hit_at_3": 0.2,
+    "hit_at_5": 0.27,
+    "hit_at_10": 0.35
+  }
+}

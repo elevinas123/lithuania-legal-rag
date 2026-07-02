@@ -1,0 +1,20 @@
+{
+  "pages_seen": 28095,
+  "pages_used": 18868,
+  "pages_skipped_empty": 6768,
+  "pages_skipped_suspicious": 2459,
+  "chunks": 33735,
+  "chars": 79056964,
+  "source_types": {
+    "docx": 974,
+    "pdf": 17894
+  },
+  "source_docs": 1960,
+  "avg_chars_per_chunk": 2343.5,
+  "max_chars": 3500,
+  "overlap": 350,
+  "min_chars": 200,
+  "include_suspicious": false,
+  "output": "data/chunks/chunks.jsonl",
+  "csv": "data/chunks/chunks.csv"
+}

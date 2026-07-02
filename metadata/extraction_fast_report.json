@@ -1,0 +1,21 @@
+{
+  "documents": 1685,
+  "by_type": {
+    "pdf": 1200,
+    "docx": 485
+  },
+  "total_chars": 38223315,
+  "total_pages": 16110,
+  "zero_text_docs": 605,
+  "low_text_docs_lt_500": 635,
+  "suspicious_docs": 728,
+  "docs_with_errors": 0,
+  "total_errors": 0,
+  "median_chars_per_doc": 2033,
+  "mean_chars_per_doc": 22684.5,
+  "pdf_docs": 1200,
+  "pdf_zero_text": 605,
+  "pdf_low_text_lt_500": 635,
+  "pdf_suspicious": 726,
+  "pdf_pages": 15625
+}
